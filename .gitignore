@@ -1,0 +1,11 @@
+# Ignore Gradle files
+build.gradle
+local.properties
+gradle-wrapper.properties
+.gradle/
+
+# Ignore IDE files
+.idea/
+*.iml
+
+apikey.properties
